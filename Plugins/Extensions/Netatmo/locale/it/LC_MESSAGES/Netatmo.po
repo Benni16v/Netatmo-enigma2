@@ -1,0 +1,474 @@
+# Signed-off-by: Dario Croci <spaeleus@croci.org>
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Netatmo v1.7.2\n"
+"POT-Creation-Date: 2023-05-20 22:28+0200\n"
+"PO-Revision-Date: 2023-05-21 10:51+0200\n"
+"Last-Translator: Dario Croci <spaeleus@croci.org>\n"
+"Language-Team: Dario Croci <spaeleus@croci.org>\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.3.1\n"
+"X-Poedit-Basepath: ../../../../../../../../..\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:132
+msgid "very good"
+msgstr "Ottimo"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:132
+msgid "good"
+msgstr "Buono"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:132
+msgid "bad"
+msgstr "Pessimo"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:132
+msgid "unhealthy"
+msgstr "Malsano"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:137
+msgid "too hot"
+msgstr "Troppo caldo"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:139
+msgid "too cold"
+msgstr "Troppo freddo"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:142
+msgid "too moist"
+msgstr "Troppo umido"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:144
+msgid "too dry"
+msgstr "Troppo secco"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:147
+msgid "CO2 too high"
+msgstr "CO2 troppo alta"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Comfort.py:147
+msgid "too loud"
+msgstr "Troppo forte"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:134
+msgid "Authorization required!!!"
+msgstr "Richiesta autorizzazione."
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:241
+msgid "Stations list:"
+msgstr "Elenco stazioni:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:245
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:41
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:40
+msgid "Close"
+msgstr "Chiudere"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:246
+msgid "Update"
+msgstr "Aggiornare"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:247
+msgid "Preferred"
+msgstr "Preferito"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:248
+msgid "Save preferred"
+msgstr "Salvare preferito"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:270
+msgid "Place"
+msgstr "Posizione"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:271
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:272
+msgid "Firmware"
+msgstr "Firmware"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:273
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:275
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:485
+msgid "Temperature"
+msgstr "Temperatura"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:274
+msgid "Temperature (min/max)"
+msgstr "Temperatura (min/max)"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:276
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:277
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:486
+msgid "Humidity"
+msgstr "Umidità"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:278
+msgid "Pressure"
+msgstr "Pressione"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:279
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:280
+msgid "CO2"
+msgstr "CO2"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:281
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:420
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:39
+msgid "Battery"
+msgstr "Batteria"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:282
+msgid "Noise"
+msgstr "Rumore"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:283
+msgid "WiFi strength"
+msgstr "Livello WiFi"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:284
+msgid "RF strength"
+msgstr "Livello RF"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:285
+msgid "Rainfall: hour"
+msgstr "Precipitazioni: ora"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:286
+msgid "Rainfall: day"
+msgstr "Precipitazioni: giorno"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:287
+msgid "Windgauge"
+msgstr "Velocità vento"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:312
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:31
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:71
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:72
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:73
+msgid "Netatmo"
+msgstr "Netatmo"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:420
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:39
+msgid "Accu"
+msgstr "Batteria"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:475
+msgid "Rainfall"
+msgstr "Piogge"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:479
+msgid "Wind strength"
+msgstr "Forza vento"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Netatmo.py:481
+msgid "Wind angle"
+msgstr "Direzione vento"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:42
+msgid "Log on"
+msgstr "Log on"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:43
+msgid "Log off"
+msgstr "Log off"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:47
+msgid "User:"
+msgstr "User:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:48
+msgid "Password:"
+msgstr "Password:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:52
+msgid "Netatmo authorization"
+msgstr "Autorizzazione Netatmo"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:57
+msgid "E-Mail and password required!"
+msgstr "Richieste email e password."
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoAuthorize.py:70
+msgid "Wrong mail address or wrong password!"
+msgstr "E-mail o password errate."
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:34
+msgid "kph"
+msgstr "kph"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:34
+msgid "mph"
+msgstr "mph"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:34
+msgid "ms"
+msgstr "ms"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:34
+msgid "beaufort"
+msgstr "Beaufort"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:34
+msgid "knot"
+msgstr "Nodi"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "N"
+msgstr "N"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "NE"
+msgstr "NE"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "E"
+msgstr "E"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "SE"
+msgstr "SE"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "S"
+msgstr "S"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "SW"
+msgstr "SO"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "W"
+msgstr "O"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:35
+msgid "NW"
+msgstr "NO"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:170
+msgid "Last refresh:"
+msgstr "Ultimo aggiornamento:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:228
+msgid "No Google Geocoding possible!"
+msgstr "Geocodifica Google impossibile."
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:518
+#, python-brace-format
+msgid "{0} seconds ago"
+msgstr "{0} secondi fa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:520
+#, python-brace-format
+msgid "{0} minute ago"
+msgstr "{0} minuto fa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:520
+#, python-brace-format
+msgid "{0} minutes ago"
+msgstr "{0} minuti fa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:522
+#, python-brace-format
+msgid "{0} hour ago"
+msgstr "{0} ora fa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:522
+#, python-brace-format
+msgid "{0} hours ago"
+msgstr "{0} ore fa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:524
+msgid "Few days ago"
+msgstr "Pochi giorni fa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:526
+msgid "Long time ago"
+msgstr "Molto tempo fa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoCore.py:564
+msgid "Last measurement:"
+msgstr "Ultima misura:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:41
+msgid "Save"
+msgstr "Salvare"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:42
+msgid "Authorize"
+msgstr "Autorizzare"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:51
+msgid "Netatmo setup"
+msgstr "Impostazioni Netatmo"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:140
+msgid "Enable:"
+msgstr "Abilitare:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:141
+msgid "Get favorites:"
+msgstr "Mostrare preferiti:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:142
+msgid "Open last selected station/module:"
+msgstr "Aprire l'ultima stazione/modulo selezionata:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:143
+msgid "Show with info bar:"
+msgstr "Mostrare con info bar:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:144
+msgid "Show with movie player:"
+msgstr "Mostrare con barra film:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:145
+msgid "Show station list:"
+msgstr "Mostrare elenco stazioni:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:146
+msgid "Power source:"
+msgstr "Fonte di energia:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:148
+msgid "Correction factor (%):"
+msgstr "Fattore di correzione (%):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:150
+msgid "Update interval (minutes):"
+msgstr "Intervallo aggiornamento (min):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:151
+msgid "Show info notification(s):"
+msgstr "Mostrare notifiche informative(s):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:157
+msgid "Notification time (in seconds):"
+msgstr "Durata notifiche (sec):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:160
+msgid "Station limits:"
+msgstr "Limiti stazione:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:163
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:189
+msgid "Temperature notification upper limit:"
+msgstr "Limite superiore notifica temperatura:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:165
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:191
+#, python-format
+msgid "Temperature upper limit (%s):"
+msgstr "Limite superiore temperatura (%s):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:166
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:193
+msgid "Temperature notification lower limit:"
+msgstr "Limite inferiore notifica temperatura:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:168
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:195
+#, python-format
+msgid "Temperature lower limit (%s):"
+msgstr "Limite inferiore temperatura (%s):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:170
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:197
+msgid "Humidity notification:"
+msgstr "Notifica umidità:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:172
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:199
+msgid "Humidity limit (%):"
+msgstr "Limite umidità (%):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:174
+msgid "Pressure notification:"
+msgstr "Notifica pressione:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:176
+#, python-format
+msgid "Pressure limit (%s):"
+msgstr "Limite pressione (%s):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:178
+msgid "Noise notification:"
+msgstr "Notifica rumore:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:180
+msgid "Noise limit (dB):"
+msgstr "Limite rumore (dB):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:182
+msgid "Co2 notification:"
+msgstr "Notifica CO2:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:184
+msgid "Co2 limit (ppm):"
+msgstr "Limite CO2 (ppm):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:201
+msgid "Rainfall notification (hour):"
+msgstr "Notifica precipitazioni (ora):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:203
+msgid "Rainfall limit (mm/hour):"
+msgstr "Limite precipitazioni (mm/ora):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:205
+msgid "Rainfall notification (day):"
+msgstr "Notifica precipitazioni (giorno):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:207
+msgid "Rainfall limit (mm/day):"
+msgstr "Limite precipitazioni (mm/giorno):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:209
+msgid "Battery notification:"
+msgstr "Notifica batteria:"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/NetatmoSetup.py:211
+msgid "Battery limit (millivolt):"
+msgstr "Limite batteria (millivolt):"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:71
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:104
+msgid "Temperature upper limit reached"
+msgstr "Raggiunto limite superiore temperatura"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:75
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:108
+msgid "Temperature lower limit reached"
+msgstr "Raggiunto limite inferiore temperatura"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:80
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:113
+msgid "Humidity limit reached"
+msgstr "Raggiunto limite umidità"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:85
+msgid "Pressure limit reached"
+msgstr "Raggiunto limite pressione"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:90
+msgid "Noise limit reached"
+msgstr "Raggiunto limite rumore"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:95
+msgid "CO2 limit reached"
+msgstr "Raggiunto limite CO2"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/Notification.py:118
+msgid "Low battery voltage"
+msgstr "Tensione batteria bassa"
+
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:71
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:72
+#: lib/enigma2/python/Plugins/Extensions/Netatmo/plugin.py:73
+msgid "Netatmo information"
+msgstr "Info Netatmo"

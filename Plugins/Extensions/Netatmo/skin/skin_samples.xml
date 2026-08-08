@@ -1,0 +1,134 @@
+<widget source="session.Netatmo" render="Label" position="0,0" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">place.area</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,0" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.name</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,20" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.module_name</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,40" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.temperature</convert>
+</widget>
+<!-- ?temp,min,max,unit -> any delimiter, any symbols and any sequence-->
+<widget source="session.Netatmo" render="Label" position="0,40" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.temperature?temp min max unit</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,60" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.humidity</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,80" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.pressure</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,100" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.co2</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,120" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.module_name</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,140" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.temperature</convert>
+</widget>
+<!-- ?temp,min,max,unit -> any delimiter, any symbols and any sequence-->
+<widget source="session.Netatmo" render="Label" position="0,140" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.temperature?temp unit (min / max)</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,160" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.humidity</convert>
+</widget>
+
+<widget source="session.Netatmo" render="Label" position="0,200" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.firmware</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,220" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.firmware</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,240" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.battery</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,240" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.battery_percent</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">rainfall.name</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">rainfall</convert>
+</widget>
+<!-- ?rain,sum1,sum24,unit -> any delimiter, any symbols and any sequence-->
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">rainfall?rain unit (sum1unit | sum24unit)</convert>
+</widget>
+
+<widget source="session.Netatmo" render="Label" position="0,300" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.when</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,320" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.when</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,340" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">station.elapsed_time</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,360" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">module.elapsed_time</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,380" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">elapsed_refresh</convert>
+</widget>
+
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">windgauge.name</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">windgauge.wind_strength</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">windgauge.wind_strength?value unit (direction)</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">windgauge.gust_strength</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">windgauge.wind_angle?value unit (direction)</convert>
+</widget>
+<widget source="session.Netatmo" render="Label" position="0,260" size="200,20" font="Regular;18" halign="left" transparent="1">
+    <convert type="Netatmo">windgauge.gust_angle?value unit (direction)</convert>
+</widget>
+
+
+<!-- Text translations are working with the converter and "$" prefix, all translation text from locale po file can be used-->
+<widget font="Regular;20" halign="left" position="20,100" render="Label" size="140,25" source="session.Netatmo">
+    <convert type="Netatmo">$N</convert>
+</widget>
+<widget font="Regular;20" halign="left" position="20,130" render="Label" size="140,25" source="session.Netatmo">
+    <convert type="Netatmo">$E</convert>
+</widget>
+<widget font="Regular;20" halign="left" position="20,160" render="Label" size="140,25" source="session.Netatmo">
+    <convert type="Netatmo">$S</convert>
+</widget>
+<widget font="Regular;20" halign="left" position="20,190" render="Label" size="140,25" source="session.Netatmo">
+    <convert type="Netatmo">$W</convert>
+</widget>
+
+<widget font="Regular;20" halign="left" position="200,100" render="Label" size="140,25" source="session.Netatmo">
+    <convert type="Netatmo">$Windgauge</convert>
+</widget>
+<widget font="Regular;20" halign="left" position="200,130" render="Label" size="140,25" source="session.Netatmo">
+    <convert type="Netatmo">$Wind strength</convert>
+</widget>
+<widget font="Regular;20" halign="left" position="200,160" render="Label" size="140,25" source="session.Netatmo">
+    <convert type="Netatmo">$Wind angle</convert>
+</widget>
+
+<!-- render="NetatmoPixmap" has 2 items for image path preselection -->
+<!-- plugin_pixmaps="images" 				use plugin path with subpath in attribute value-->
+<!-- skin_pixmaps="my_skin/path/to_images"	use skin base path with subpath in attribute value -->
+<!-- no entry use skin path -->
+
+<!-- if skin images should used, remove the plugin_pixmaps="images" entry and use pixmap="skin_name/path_to_image.png"-->
+<widget plugin_pixmaps="images" pixmap="rainfall.png" pixtype="rain" position="1150,30" render="NetatmoPixmap" size="42,30" source="session.Netatmo" alphatest="blend"></widget>
+<widget plugin_pixmaps="images" pixmaps="co2_1.png,co2_2.png,co2_3.png,co2_4.png,co2_5.png,co2_6.png,co2_7.png,co2_8.png,co2_9.png,co2_10.png" pixtype="co2" position="160,28" render="NetatmoPixmap" size="30,30" source="session.Netatmo" alphatest="blend"></widget>
+<widget skin_pixmaps="my_skin/path/to_images" pixmaps="co2_1.png,co2_2.png,co2_3.png,co2_4.png,co2_5.png,co2_6.png,co2_7.png,co2_8.png,co2_9.png,co2_10.png" pixtype="co2" position="160,28" render="NetatmoPixmap" size="30,30" source="session.Netatmo" alphatest="blend"></widget>
+<widget plugin_pixmaps="images" pixmaps="wifi_unknown.png,wifi_low.png,wifi_medium.png,wifi_high.png,wifi_full.png" pixtype="wifi_status" position="100,28" render="NetatmoPixmap" size="42,30" source="session.Netatmo" alphatest="blend"></widget>
+<widget plugin_pixmaps="images" pixmaps="signal_unknown.png,signal_verylow.png,signal_low.png,signal_medium.png,signal_high.png,signal_full.png" pixtype="rf_status" position="600,30" render="NetatmoPixmap" size="48,24" source="session.Netatmo" alphatest="blend"></widget>
+<widget plugin_pixmaps="images" pixmaps="battery_unknown.png,battery_verylow.png,battery_low.png,battery_medium.png,battery_high.png,battery_full.png" pixtype="battery_vp" position="660,30" render="NetatmoPixmap" size="50,24" source="session.Netatmo" alphatest="blend"></widget>

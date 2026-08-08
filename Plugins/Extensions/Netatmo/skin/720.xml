@@ -1,0 +1,87 @@
+<skin>
+    <screen flags="wfNoBorder" name="Netatmo_V5" position="center,center" size="720,490" title=" ">
+        <widget font="Regular;20" position="15,15" render="Label" size="225,24" source="Title" transparent="1"/>
+        <widget font="Regular;18" name="key_red" position="45,420" size="140,28" transparent="1" valign="top" zPosition="1"/>
+        <widget font="Regular;18" name="key_green" position="225,420" size="140,28" transparent="1" valign="top" zPosition="1"/>
+        <widget font="Regular;18" name="key_yellow" position="395,420" size="140,28" transparent="1" valign="top" zPosition="1"/>
+        <widget font="Regular;18" name="key_blue" position="575,420" size="140,56" transparent="1" valign="top" zPosition="1"/>
+        <widget name="button_red" pixmap="skin_default/buttons/button_red.png" position="15,420" size="20,20"/>
+        <widget name="button_green"  pixmap="skin_default/buttons/button_green.png" position="195,420" size="20,20"/>
+        <widget name="button_yellow" pixmap="skin_default/buttons/button_yellow.png" position="365,420" size="20,20"/>
+        <widget name="button_blue" pixmap="skin_default/buttons/button_blue.png" position="545,420" size="20,20"/>
+        <ePixmap alphatest="blend" pixmap="skin_default/buttons/key_menu.png" position="615,380" size="35,25"/>
+        <widget font="Regular;18" name="stations_txt" position="15,40" size="260,28" transparent="1" valign="top"/>
+        <widget font="Regular;14" name="last_refresh" position="400,15" size="380,20" transparent="1"/>
+        <widget font="Regular;14" name="station.when" position="400,35" size="380,20" transparent="1"/>
+        <widget enableWrapAround="1" name="stations" position="15,70" scrollbarMode="showOnDemand" size="370,90" transparent="1" zPosition="2"/>
+        <widget font="Regular;18" name="Place" position="400,60" size="190,30" transparent="1"/>
+        <widget font="Regular;18" name="place.area" position="500,60" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="station.module_name" position="15,170" size="300,30" transparent="1"/>
+        <widget font="Regular;18" name="Firmware station" position="400,170" size="120,30" transparent="1"/>
+        <widget font="Regular;18" name="station.firmware" position="500,170" size="130,30" transparent="1"/>
+        <widget font="Regular;18" name="Temperature station" position="45,190" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="station.temperature" position="220,190" size="150,30" transparent="1"/>
+        <widget font="Regular;18" name="Humidity station" position="45,210" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="station.humidity" position="220,210" size="150,30" transparent="1"/>
+        <widget font="Regular;18" name="Pressure" position="45,230" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="station.pressure" position="220,232" size="150,30" transparent="1"/>
+        <widget font="Regular;18" name="CO2 station" position="45,250" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="station.co2" position="220,250" size="200,30" transparent="1"/>
+        <widget alphatest="blend" name="co2_pixmap" pixmaps="/usr/lib/enigma2/python/Plugins/Extensions/Netatmo/images/co2_1.png" position="330,249" size="30,30" transparent="1"/>
+        <widget font="Regular;18" name="Noise" position="45,270" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="station.noise" position="220,270" size="150,30" transparent="1"/>
+        <widget name="noise_slider" pixmap="/usr/lib/enigma2/python/Plugins/Extensions/Netatmo/images/slider.png" position="300,276" size="175,10" transparent="1"/>
+        <widget font="Regular;18" name="WiFi strength" position="430,190" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="station.wifi_status" position="600,190" size="150,30" transparent="1"/>
+        <widget alphatest="blend" name="wifi_pixmap" pixmaps="/usr/lib/enigma2/python/Plugins/Extensions/Netatmo/images/wifi_unknown.png" position="650,187" size="42,30" transparent="1"/>
+        <widget font="Regular;18" name="module.module_name" position="15,305" size="300,30" transparent="1"/>
+        <widget font="Regular;18" name="Firmware module" position="400,305" size="120,30" transparent="1"/>
+        <widget font="Regular;18" name="module.firmware" position="500,305" size="130,30" transparent="1"/>
+        <widget font="Regular;18" name="Temperature module" position="45,325" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="module.temperature" position="220,325" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="Humidity module" position="45,345" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="module.humidity" position="220,345" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="Battery" position="45,365" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="module.battery_percent" position="220,365" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="CO2 module" position="45,385" size="200,30" transparent="1"/>
+        <widget alphatest="blend" name="co2_pixmap_module" pixmaps="/usr/lib/enigma2/python/Plugins/Extensions/Netatmo/images/co2_1.png" position="330,385" size="30,30" transparent="1"/>
+        <widget font="Regular;18" name="module.co2" position="220,385" size="200,30" transparent="1"/>
+        <widget alphatest="blend" name="battery_pixmap" pixmaps="/usr/lib/enigma2/python/Plugins/Extensions/Netatmo/images/battery_unknown.png" position="320,365" size="50,24" transparent="1"/>
+        <widget font="Regular;18" name="RF strength" position="430,325" size="200,30" transparent="1"/>
+        <widget font="Regular;18" name="module.rf_status" position="600,325" size="140,30" transparent="1"/>
+        <widget alphatest="blend" name="signal_pixmap" pixmaps="/usr/lib/enigma2/python/Plugins/Extensions/Netatmo/images/signal_unknown.png" position="650,322" size="48,24" transparent="1" zPosition="1"/>
+        <widget font="Regular;18" name="Rainfall1" position="430,80" size="220,30" transparent="1"/>
+        <widget font="Regular;18" name="rainfall?sum1" position="600,80" size="120,30" transparent="1"/>
+        <widget font="Regular;18" name="Rainfall24" position="430,100" size="220,30" transparent="1"/>
+        <widget font="Regular;18" name="rainfall?sum24" position="600,100" size="120,30" transparent="1"/>
+    </screen>
+    <screen name="NetatmoSetup_V5" position="center,center" size="560,400" title=" ">
+        <widget enableWrapAround="1" name="config" position="5,45" scrollbarMode="showOnDemand" size="555,350" transparent="1" zPosition="2"/>
+        <ePixmap alphatest="on" pixmap="skin_default/buttons/red.png" position="0,0" size="140,40"/>
+        <widget font="Regular;17" halign="center" position="0,0" render="Label" shadowColor="#000000" shadowOffset="-1,-1" size="140,40" source="key_red" transparent="1" valign="center" zPosition="1"/>
+        <ePixmap alphatest="on" pixmap="skin_default/buttons/green.png" position="150,0" size="140,40"/>
+        <widget font="Regular;17" halign="center" position="150,0" render="Label" shadowColor="#000000" shadowOffset="-1,-1" size="140,40" source="key_green" transparent="1" valign="center" zPosition="1"/>
+        <ePixmap alphatest="on" pixmap="skin_default/buttons/blue.png" position="300,0" size="140,40"/>
+        <widget font="Regular;17" halign="center" position="300,0" render="Label" shadowColor="#000000" shadowOffset="-1,-1" size="140,40" source="key_blue" transparent="1" valign="center" zPosition="1"/>
+    </screen>
+    <screen flags="wfNoBorder" name="NetatmoBar_V5" position="0,0" size="200,140" title=" ">
+		<widget source="session.Netatmo" render="Label" position="10,20" size="200,20" font="Regular;18" halign="left" transparent="1">
+		    <convert type="Netatmo">station.name</convert>
+		</widget>
+		<widget source="session.Netatmo" render="Label" position="10,40" size="200,20" font="Regular;18" halign="left" transparent="1">
+		    <convert type="Netatmo">station.temperature</convert>
+		</widget>
+		<widget source="session.Netatmo" render="Label" position="10,60" size="200,20" font="Regular;18" halign="left" transparent="1">
+		    <convert type="Netatmo">station.humidity</convert>
+		</widget>
+		<widget source="session.Netatmo" render="Label" position="10,80" size="200,20" font="Regular;18" halign="left" transparent="1">
+		    <convert type="Netatmo">station.co2</convert>
+		</widget>
+		<widget source="session.Netatmo" render="Label" position="20,100" size="200,20" font="Regular;18" halign="left" transparent="1">
+		    <convert type="Netatmo">module.module_name</convert>
+		</widget>
+		<widget source="session.Netatmo" render="Label" position="20,120" size="200,20" font="Regular;18" halign="left" transparent="1">
+		    <convert type="Netatmo">module.temperature</convert>
+		</widget>
+    </screen>
+</skin>

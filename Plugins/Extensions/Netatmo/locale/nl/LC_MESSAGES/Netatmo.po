@@ -1,0 +1,472 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Netatmo(POT)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-02-17 20:46+0100\n"
+"PO-Revision-Date: 2018-02-17 20:46+0100\n"
+"Last-Translator: cmikula\n"
+"Language-Team: \n"
+"Language: de_AT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: _(;gettext;gettext_noop\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Generator: Poedit 1.5.7\n"
+"X-Poedit-Language: Dutch\n"
+"X-Poedit-SearchPath-0: ../../..\n"
+
+#: ../../../Netatmo.py:134
+msgid "Authorization required!!!"
+msgstr "Aanmelden vereist!!!"
+
+#: ../../../Netatmo.py:241
+msgid "Stations list:"
+msgstr "Stationlijst:"
+
+#: ../../../Netatmo.py:245
+#: ../../../NetatmoAuthorize.py:41
+#: ../../../NetatmoSetup.py:40
+msgid "Close"
+msgstr "Sluiten"
+
+#: ../../../Netatmo.py:246
+msgid "Update"
+msgstr "Actualiseren"
+
+#: ../../../Netatmo.py:247
+msgid "Preferred"
+msgstr "Favoriet"
+
+#: ../../../Netatmo.py:248
+msgid "Save preferred"
+msgstr "Favoriet opslaan"
+
+#: ../../../Netatmo.py:270
+msgid "Place"
+msgstr "Locatie"
+
+#: ../../../Netatmo.py:271
+#: ../../../Netatmo.py:272
+msgid "Firmware"
+msgstr "Firmware"
+
+#: ../../../Netatmo.py:273
+#: ../../../Netatmo.py:275
+#: ../../../Netatmo.py:485
+msgid "Temperature"
+msgstr "Temperatuur"
+
+#: ../../../Netatmo.py:274
+msgid "Temperature (min/max)"
+msgstr "Temperatuur (min/max)"
+
+#: ../../../Netatmo.py:276
+#: ../../../Netatmo.py:277
+#: ../../../Netatmo.py:486
+msgid "Humidity"
+msgstr "Vochtigheid"
+
+#: ../../../Netatmo.py:278
+msgid "Pressure"
+msgstr "Luchtdruk"
+
+#: ../../../Netatmo.py:279
+#: ../../../Netatmo.py:280
+msgid "CO2"
+msgstr "CO2"
+
+#: ../../../Netatmo.py:281
+#: ../../../Netatmo.py:420
+#: ../../../plugin.py:39
+msgid "Battery"
+msgstr "Batterij"
+
+#: ../../../Netatmo.py:282
+msgid "Noise"
+msgstr "Geluid"
+
+#: ../../../Netatmo.py:283
+msgid "WiFi strength"
+msgstr "WiFi kwaliteit"
+
+#: ../../../Netatmo.py:284
+msgid "RF strength"
+msgstr "RF kwaliteit"
+
+#: ../../../Netatmo.py:285
+msgid "Rainfall: hour"
+msgstr "Neerslag: uur"
+
+#: ../../../Netatmo.py:286
+msgid "Rainfall: day"
+msgstr "Neerslag: dag"
+
+#: ../../../Netatmo.py:287
+msgid "Windgauge"
+msgstr "Windmeter"
+
+#: ../../../Netatmo.py:312
+#: ../../../Notification.py:31
+#: ../../../plugin.py:70
+#: ../../../plugin.py:71
+#: ../../../plugin.py:72
+msgid "Netatmo"
+msgstr "Netatmo"
+
+#: ../../../Netatmo.py:420
+#: ../../../plugin.py:39
+msgid "Accu"
+msgstr "Accu"
+
+#: ../../../Netatmo.py:475
+msgid "Rainfall"
+msgstr "Neerslag"
+
+#: ../../../Netatmo.py:479
+msgid "Wind strength"
+msgstr "Windkracht"
+
+#: ../../../Netatmo.py:481
+msgid "Wind angle"
+msgstr "Windrichting"
+
+#: ../../../Notification.py:71
+#: ../../../Notification.py:104
+msgid "Temperature upper limit reached"
+msgstr "Max. temperatuur bereikt"
+
+#: ../../../Notification.py:75
+#: ../../../Notification.py:108
+msgid "Temperature lower limit reached"
+msgstr "Min. temperatuur bereikt"
+
+#: ../../../Notification.py:80
+#: ../../../Notification.py:113
+msgid "Humidity limit reached"
+msgstr "Vochtigheidslimiet bereikt"
+
+#: ../../../Notification.py:85
+msgid "Pressure limit reached"
+msgstr "Druklimiet bereikt"
+
+#: ../../../Notification.py:90
+msgid "Noise limit reached"
+msgstr "Geluidslimiet bereikt"
+
+#: ../../../Notification.py:95
+msgid "CO2 limit reached"
+msgstr "CO2 limiet bereikt"
+
+#: ../../../Notification.py:118
+msgid "Low battery voltage"
+msgstr "Lage batterijspanning"
+
+#: ../../../plugin.py:70
+#: ../../../plugin.py:71
+#: ../../../plugin.py:72
+msgid "Netatmo information"
+msgstr "Netatmo informatie"
+
+#: ../../../NetatmoAuthorize.py:42
+msgid "Log on"
+msgstr "Aanmelden"
+
+#: ../../../NetatmoAuthorize.py:43
+msgid "Log off"
+msgstr "Afmelden"
+
+#: ../../../NetatmoAuthorize.py:47
+msgid "User:"
+msgstr "Gebruiker:"
+
+#: ../../../NetatmoAuthorize.py:48
+msgid "Password:"
+msgstr "Paswoord:"
+
+#: ../../../NetatmoAuthorize.py:52
+msgid "Netatmo authorization"
+msgstr "Netatmo aanmelden"
+
+#: ../../../NetatmoAuthorize.py:57
+msgid "E-Mail and password required!"
+msgstr "Mailadres en paswoord vereist!"
+
+#: ../../../NetatmoAuthorize.py:70
+msgid "Wrong mail address or wrong password!"
+msgstr "Foutief mailadres of paswoord"
+
+#: ../../../Comfort.py:132
+msgid "very good"
+msgstr "zeer mooi"
+
+#: ../../../Comfort.py:132
+msgid "good"
+msgstr "mooi"
+
+#: ../../../Comfort.py:132
+msgid "bad"
+msgstr "slecht"
+
+#: ../../../Comfort.py:132
+msgid "unhealthy"
+msgstr "ongezond"
+
+#: ../../../Comfort.py:137
+msgid "too hot"
+msgstr "te warm"
+
+#: ../../../Comfort.py:139
+msgid "too cold"
+msgstr "te koud"
+
+#: ../../../Comfort.py:142
+msgid "too moist"
+msgstr "te vochtig"
+
+#: ../../../Comfort.py:144
+msgid "too dry"
+msgstr "te droog"
+
+#: ../../../Comfort.py:147
+msgid "CO2 too high"
+msgstr "CO2 te hoog"
+
+#: ../../../Comfort.py:147
+msgid "too loud"
+msgstr "te luid"
+
+#: ../../../NetatmoCore.py:34
+msgid "kph"
+msgstr "km/u"
+
+#: ../../../NetatmoCore.py:34
+msgid "mph"
+msgstr "mi/u"
+
+#: ../../../NetatmoCore.py:34
+msgid "ms"
+msgstr "m/s"
+
+#: ../../../NetatmoCore.py:34
+msgid "beaufort"
+msgstr "beaufort"
+
+#: ../../../NetatmoCore.py:34
+msgid "knot"
+msgstr "knopen"
+
+#: ../../../NetatmoCore.py:35
+msgid "N"
+msgstr "N"
+
+#: ../../../NetatmoCore.py:35
+msgid "NE"
+msgstr "NO"
+
+#: ../../../NetatmoCore.py:35
+msgid "E"
+msgstr "O"
+
+#: ../../../NetatmoCore.py:35
+msgid "SE"
+msgstr "ZO"
+
+#: ../../../NetatmoCore.py:35
+msgid "S"
+msgstr "Z"
+
+#: ../../../NetatmoCore.py:35
+msgid "SW"
+msgstr "ZW"
+
+#: ../../../NetatmoCore.py:35
+msgid "W"
+msgstr "W"
+
+#: ../../../NetatmoCore.py:35
+msgid "NW"
+msgstr "NW"
+
+#: ../../../NetatmoCore.py:170
+msgid "Last refresh:"
+msgstr "Geactualiseerd:"
+
+#: ../../../NetatmoCore.py:225
+msgid "No Google Geocoding possible!"
+msgstr "Geen Google geocoding mogelijk!"
+
+#: ../../../NetatmoCore.py:489
+msgid "{0} seconds ago"
+msgstr "{0} seconden geleden"
+
+#: ../../../NetatmoCore.py:491
+msgid "{0} minute ago"
+msgstr "{0} minuut geleden"
+
+#: ../../../NetatmoCore.py:491
+msgid "{0} minutes ago"
+msgstr "{0} minuten geleden"
+
+#: ../../../NetatmoCore.py:493
+msgid "{0} hour ago"
+msgstr "{0} uur geleden"
+
+#: ../../../NetatmoCore.py:493
+msgid "{0} hours ago"
+msgstr "{0} uren geleden"
+
+#: ../../../NetatmoCore.py:495
+msgid "Few days ago"
+msgstr "paar dagen geleden"
+
+#: ../../../NetatmoCore.py:497
+msgid "Long time ago"
+msgstr "Lang geleden"
+
+#: ../../../NetatmoCore.py:535
+msgid "Last measurement:"
+msgstr "Laatste meting:"
+
+#: ../../../NetatmoSetup.py:41
+msgid "Save"
+msgstr "Bewaren"
+
+#: ../../../NetatmoSetup.py:42
+msgid "Authorize"
+msgstr "Aanmelden"
+
+#: ../../../NetatmoSetup.py:51
+msgid "Netatmo setup"
+msgstr "Netatmo instellen"
+
+#: ../../../NetatmoSetup.py:140
+msgid "Enable:"
+msgstr "Activeren:"
+
+#: ../../../NetatmoSetup.py:141
+msgid "Get favorites:"
+msgstr "Favorieten weergeven:"
+
+#: ../../../NetatmoSetup.py:142
+msgid "Open last selected station/module:"
+msgstr "Laatst geselecteerde station/module openen:"
+
+#: ../../../NetatmoSetup.py:143
+msgid "Show with info bar:"
+msgstr "Weergeven met infobar"
+
+#: ../../../NetatmoSetup.py:144
+msgid "Show with movie player:"
+msgstr "Weergeven met media player:"
+
+#: ../../../NetatmoSetup.py:145
+msgid "Show station list:"
+msgstr "Stationlijst weergeven:"
+
+#: ../../../NetatmoSetup.py:146
+msgid "Power source:"
+msgstr "Krachtbron:"
+
+#: ../../../NetatmoSetup.py:148
+msgid "Correction factor (%):"
+msgstr "Correctiefactor (%):"
+
+#: ../../../NetatmoSetup.py:150
+msgid "Update interval (minutes):"
+msgstr "Actualiseringsinterval (min):"
+
+#: ../../../NetatmoSetup.py:151
+msgid "Show info notification(s):"
+msgstr "Waarschuwingen weergeven:"
+
+#: ../../../NetatmoSetup.py:157
+msgid "Notification time (in seconds):"
+msgstr "Waarschuwingstijd (seconden):"
+
+#: ../../../NetatmoSetup.py:160
+msgid "Station limits:"
+msgstr "Stationlimieten:"
+
+#: ../../../NetatmoSetup.py:163
+#: ../../../NetatmoSetup.py:189
+msgid "Temperature notification upper limit:"
+msgstr "Waarschuwingen binnentemperatuur:"
+
+#: ../../../NetatmoSetup.py:165
+#: ../../../NetatmoSetup.py:191
+#, python-format
+msgid "Temperature upper limit (%s):"
+msgstr "Max. temperatuur (%s)"
+
+#: ../../../NetatmoSetup.py:166
+#: ../../../NetatmoSetup.py:193
+msgid "Temperature notification lower limit:"
+msgstr "Waarschuwingen binnentemperatuur:"
+
+#: ../../../NetatmoSetup.py:168
+#: ../../../NetatmoSetup.py:195
+#, python-format
+msgid "Temperature lower limit (%s):"
+msgstr "Min. temperatuur (%s)"
+
+#: ../../../NetatmoSetup.py:170
+#: ../../../NetatmoSetup.py:197
+msgid "Humidity notification:"
+msgstr "Waarschuwingen binnenvochtigheid:"
+
+#: ../../../NetatmoSetup.py:172
+#: ../../../NetatmoSetup.py:199
+msgid "Humidity limit (%):"
+msgstr "Binnenvochtigheid limiet (%):"
+
+#: ../../../NetatmoSetup.py:174
+msgid "Pressure notification:"
+msgstr "Waarschuwingen binnenluchtdruk:"
+
+#: ../../../NetatmoSetup.py:176
+#, python-format
+msgid "Pressure limit (%s):"
+msgstr "Binnenluchtdruk limiet (%s):"
+
+#: ../../../NetatmoSetup.py:178
+msgid "Noise notification:"
+msgstr "Waarschuwingen binnengeluid:"
+
+#: ../../../NetatmoSetup.py:180
+msgid "Noise limit (dB):"
+msgstr "Binnengeluid limiet (db):"
+
+#: ../../../NetatmoSetup.py:182
+msgid "Co2 notification:"
+msgstr "Waarschuwingen weergeven:"
+
+#: ../../../NetatmoSetup.py:184
+msgid "Co2 limit (ppm):"
+msgstr "Binnen-CO2 limiet (ppm):"
+
+#: ../../../NetatmoSetup.py:201
+msgid "Rainfall notification (hour):"
+msgstr "Waarschuwing neerslag (uur):"
+
+#: ../../../NetatmoSetup.py:203
+msgid "Rainfall limit (mm/hour):"
+msgstr "Limiet neerslag (mm/uur):"
+
+#: ../../../NetatmoSetup.py:205
+msgid "Rainfall notification (day):"
+msgstr "Waarschuwing neerslag (dag):"
+
+#: ../../../NetatmoSetup.py:207
+msgid "Rainfall limit (mm/day):"
+msgstr "Limiet neerslag (mm/dag):"
+
+#: ../../../NetatmoSetup.py:209
+msgid "Battery notification:"
+msgstr "Waarschuwing batterij:"
+
+#: ../../../NetatmoSetup.py:211
+msgid "Battery limit (millivolt):"
+msgstr "Buitenbatterij limiet (millivolt):"
+

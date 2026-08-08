@@ -1,0 +1,471 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Netatmo(POT)\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2018-02-17 20:47+0100\n"
+"PO-Revision-Date: 2018-02-17 20:47+0100\n"
+"Last-Translator: cmikula\n"
+"Language-Team: cmikula\n"
+"Language: de_AT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: _(;gettext;gettext_noop\n"
+"X-Poedit-Basepath: .\n"
+"X-Poedit-SourceCharset: utf-8\n"
+"X-Generator: Poedit 1.5.4\n"
+"X-Poedit-SearchPath-0: ..\n"
+
+#: ../Netatmo.py:134
+msgid "Authorization required!!!"
+msgstr ""
+
+#: ../Netatmo.py:241
+msgid "Stations list:"
+msgstr ""
+
+#: ../Netatmo.py:245
+#: ../NetatmoAuthorize.py:41
+#: ../NetatmoSetup.py:40
+msgid "Close"
+msgstr ""
+
+#: ../Netatmo.py:246
+msgid "Update"
+msgstr ""
+
+#: ../Netatmo.py:247
+msgid "Preferred"
+msgstr ""
+
+#: ../Netatmo.py:248
+msgid "Save preferred"
+msgstr ""
+
+#: ../Netatmo.py:270
+msgid "Place"
+msgstr ""
+
+#: ../Netatmo.py:271
+#: ../Netatmo.py:272
+msgid "Firmware"
+msgstr ""
+
+#: ../Netatmo.py:273
+#: ../Netatmo.py:275
+#: ../Netatmo.py:485
+msgid "Temperature"
+msgstr ""
+
+#: ../Netatmo.py:274
+msgid "Temperature (min/max)"
+msgstr ""
+
+#: ../Netatmo.py:276
+#: ../Netatmo.py:277
+#: ../Netatmo.py:486
+msgid "Humidity"
+msgstr ""
+
+#: ../Netatmo.py:278
+msgid "Pressure"
+msgstr ""
+
+#: ../Netatmo.py:279
+#: ../Netatmo.py:280
+msgid "CO2"
+msgstr ""
+
+#: ../Netatmo.py:281
+#: ../Netatmo.py:420
+#: ../plugin.py:39
+msgid "Battery"
+msgstr ""
+
+#: ../Netatmo.py:282
+msgid "Noise"
+msgstr ""
+
+#: ../Netatmo.py:283
+msgid "WiFi strength"
+msgstr ""
+
+#: ../Netatmo.py:284
+msgid "RF strength"
+msgstr ""
+
+#: ../Netatmo.py:285
+msgid "Rainfall: hour"
+msgstr ""
+
+#: ../Netatmo.py:286
+msgid "Rainfall: day"
+msgstr ""
+
+#: ../Netatmo.py:287
+msgid "Windgauge"
+msgstr ""
+
+#: ../Netatmo.py:312
+#: ../Notification.py:31
+#: ../plugin.py:70
+#: ../plugin.py:71
+#: ../plugin.py:72
+msgid "Netatmo"
+msgstr ""
+
+#: ../Netatmo.py:420
+#: ../plugin.py:39
+msgid "Accu"
+msgstr ""
+
+#: ../Netatmo.py:475
+msgid "Rainfall"
+msgstr ""
+
+#: ../Netatmo.py:479
+msgid "Wind strength"
+msgstr ""
+
+#: ../Netatmo.py:481
+msgid "Wind angle"
+msgstr ""
+
+#: ../Notification.py:71
+#: ../Notification.py:104
+msgid "Temperature upper limit reached"
+msgstr ""
+
+#: ../Notification.py:75
+#: ../Notification.py:108
+msgid "Temperature lower limit reached"
+msgstr ""
+
+#: ../Notification.py:80
+#: ../Notification.py:113
+msgid "Humidity limit reached"
+msgstr ""
+
+#: ../Notification.py:85
+msgid "Pressure limit reached"
+msgstr ""
+
+#: ../Notification.py:90
+msgid "Noise limit reached"
+msgstr ""
+
+#: ../Notification.py:95
+msgid "CO2 limit reached"
+msgstr ""
+
+#: ../Notification.py:118
+msgid "Low battery voltage"
+msgstr ""
+
+#: ../plugin.py:70
+#: ../plugin.py:71
+#: ../plugin.py:72
+msgid "Netatmo information"
+msgstr ""
+
+#: ../NetatmoAuthorize.py:42
+msgid "Log on"
+msgstr ""
+
+#: ../NetatmoAuthorize.py:43
+msgid "Log off"
+msgstr ""
+
+#: ../NetatmoAuthorize.py:47
+msgid "User:"
+msgstr ""
+
+#: ../NetatmoAuthorize.py:48
+msgid "Password:"
+msgstr ""
+
+#: ../NetatmoAuthorize.py:52
+msgid "Netatmo authorization"
+msgstr ""
+
+#: ../NetatmoAuthorize.py:57
+msgid "E-Mail and password required!"
+msgstr ""
+
+#: ../NetatmoAuthorize.py:70
+msgid "Wrong mail address or wrong password!"
+msgstr ""
+
+#: ../Comfort.py:132
+msgid "very good"
+msgstr ""
+
+#: ../Comfort.py:132
+msgid "good"
+msgstr ""
+
+#: ../Comfort.py:132
+msgid "bad"
+msgstr ""
+
+#: ../Comfort.py:132
+msgid "unhealthy"
+msgstr ""
+
+#: ../Comfort.py:137
+msgid "too hot"
+msgstr ""
+
+#: ../Comfort.py:139
+msgid "too cold"
+msgstr ""
+
+#: ../Comfort.py:142
+msgid "too moist"
+msgstr ""
+
+#: ../Comfort.py:144
+msgid "too dry"
+msgstr ""
+
+#: ../Comfort.py:147
+msgid "CO2 too high"
+msgstr ""
+
+#: ../Comfort.py:147
+msgid "too loud"
+msgstr ""
+
+#: ../NetatmoCore.py:34
+msgid "kph"
+msgstr ""
+
+#: ../NetatmoCore.py:34
+msgid "mph"
+msgstr ""
+
+#: ../NetatmoCore.py:34
+msgid "ms"
+msgstr ""
+
+#: ../NetatmoCore.py:34
+msgid "beaufort"
+msgstr ""
+
+#: ../NetatmoCore.py:34
+msgid "knot"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "N"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "NE"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "E"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "SE"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "S"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "SW"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "W"
+msgstr ""
+
+#: ../NetatmoCore.py:35
+msgid "NW"
+msgstr ""
+
+#: ../NetatmoCore.py:170
+msgid "Last refresh:"
+msgstr ""
+
+#: ../NetatmoCore.py:225
+msgid "No Google Geocoding possible!"
+msgstr ""
+
+#: ../NetatmoCore.py:489
+msgid "{0} seconds ago"
+msgstr ""
+
+#: ../NetatmoCore.py:491
+msgid "{0} minute ago"
+msgstr ""
+
+#: ../NetatmoCore.py:491
+msgid "{0} minutes ago"
+msgstr ""
+
+#: ../NetatmoCore.py:493
+msgid "{0} hour ago"
+msgstr ""
+
+#: ../NetatmoCore.py:493
+msgid "{0} hours ago"
+msgstr ""
+
+#: ../NetatmoCore.py:495
+msgid "Few days ago"
+msgstr ""
+
+#: ../NetatmoCore.py:497
+msgid "Long time ago"
+msgstr ""
+
+#: ../NetatmoCore.py:535
+msgid "Last measurement:"
+msgstr ""
+
+#: ../NetatmoSetup.py:41
+msgid "Save"
+msgstr ""
+
+#: ../NetatmoSetup.py:42
+msgid "Authorize"
+msgstr ""
+
+#: ../NetatmoSetup.py:51
+msgid "Netatmo setup"
+msgstr ""
+
+#: ../NetatmoSetup.py:140
+msgid "Enable:"
+msgstr ""
+
+#: ../NetatmoSetup.py:141
+msgid "Get favorites:"
+msgstr ""
+
+#: ../NetatmoSetup.py:142
+msgid "Open last selected station/module:"
+msgstr ""
+
+#: ../NetatmoSetup.py:143
+msgid "Show with info bar:"
+msgstr ""
+
+#: ../NetatmoSetup.py:144
+msgid "Show with movie player:"
+msgstr ""
+
+#: ../NetatmoSetup.py:145
+msgid "Show station list:"
+msgstr ""
+
+#: ../NetatmoSetup.py:146
+msgid "Power source:"
+msgstr ""
+
+#: ../NetatmoSetup.py:148
+msgid "Correction factor (%):"
+msgstr ""
+
+#: ../NetatmoSetup.py:150
+msgid "Update interval (minutes):"
+msgstr ""
+
+#: ../NetatmoSetup.py:151
+msgid "Show info notification(s):"
+msgstr ""
+
+#: ../NetatmoSetup.py:157
+msgid "Notification time (in seconds):"
+msgstr ""
+
+#: ../NetatmoSetup.py:160
+msgid "Station limits:"
+msgstr ""
+
+#: ../NetatmoSetup.py:163
+#: ../NetatmoSetup.py:189
+msgid "Temperature notification upper limit:"
+msgstr ""
+
+#: ../NetatmoSetup.py:165
+#: ../NetatmoSetup.py:191
+#, python-format
+msgid "Temperature upper limit (%s):"
+msgstr ""
+
+#: ../NetatmoSetup.py:166
+#: ../NetatmoSetup.py:193
+msgid "Temperature notification lower limit:"
+msgstr ""
+
+#: ../NetatmoSetup.py:168
+#: ../NetatmoSetup.py:195
+#, python-format
+msgid "Temperature lower limit (%s):"
+msgstr ""
+
+#: ../NetatmoSetup.py:170
+#: ../NetatmoSetup.py:197
+msgid "Humidity notification:"
+msgstr ""
+
+#: ../NetatmoSetup.py:172
+#: ../NetatmoSetup.py:199
+msgid "Humidity limit (%):"
+msgstr ""
+
+#: ../NetatmoSetup.py:174
+msgid "Pressure notification:"
+msgstr ""
+
+#: ../NetatmoSetup.py:176
+#, python-format
+msgid "Pressure limit (%s):"
+msgstr ""
+
+#: ../NetatmoSetup.py:178
+msgid "Noise notification:"
+msgstr ""
+
+#: ../NetatmoSetup.py:180
+msgid "Noise limit (dB):"
+msgstr ""
+
+#: ../NetatmoSetup.py:182
+msgid "Co2 notification:"
+msgstr ""
+
+#: ../NetatmoSetup.py:184
+msgid "Co2 limit (ppm):"
+msgstr ""
+
+#: ../NetatmoSetup.py:201
+msgid "Rainfall notification (hour):"
+msgstr ""
+
+#: ../NetatmoSetup.py:203
+msgid "Rainfall limit (mm/hour):"
+msgstr ""
+
+#: ../NetatmoSetup.py:205
+msgid "Rainfall notification (day):"
+msgstr ""
+
+#: ../NetatmoSetup.py:207
+msgid "Rainfall limit (mm/day):"
+msgstr ""
+
+#: ../NetatmoSetup.py:209
+msgid "Battery notification:"
+msgstr ""
+
+#: ../NetatmoSetup.py:211
+msgid "Battery limit (millivolt):"
+msgstr ""
+
