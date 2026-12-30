@@ -22,7 +22,7 @@
 from __future__ import print_function
 from Tools.Directories import resolveFilename, SCOPE_SKIN_IMAGE, SCOPE_CURRENT_SKIN, SCOPE_CURRENT_PLUGIN
 from os import path
-from skin import loadPixmap
+from Tools.LoadPixmap import LoadPixmap
 from Components.Renderer.Pixmap import Pixmap
 from Plugins.Extensions.Netatmo.Netatmo import netatmo, ControlHelper  # @UnresolvedImport
 
@@ -52,7 +52,7 @@ class NetatmoPixmap(Pixmap, ControlHelper):
 				if attrib == "pixmaps":
 					pixmaps = value.split(',')
 					for p in pixmaps:
-						self.pixmaps.append(loadPixmap(path.join(pix_path, p), desktop))
+						self.pixmaps.append(LoadPixmap(path.join(pix_path, p), desktop))
 				elif attrib == "pixmap":
 					pixmap = path.join(pix_path, value)
 				elif attrib == "pixtype":
